@@ -1,12 +1,12 @@
-$ git branch -a
-  bug-fix-typo
-* main
+Verified GitHub branch listing for Nitin9353/simpleinterest
+Source: GitHub REST API GET /repos/Nitin9353/simpleinterest/branches
 
-$ git branch -vv
-  bug-fix-typo 668e417 README wording update
-* main         4fb9935 Merge pull request #1 from Nitin9353/bug-fix-typo
+bug-fix-revert  79cc14fd2c608dc68916080c1c1ff486d266d85b
+bug-fix-typo    668e41794f076977516a8655599dbf0182d1be61
+main            79cc14fd2c608dc68916080c1c1ff486d266d85b
 
-Verified GitHub branch status:
-- main is the default branch and contains merge commit 4fb99353f3d63dcd0f594bac3dac8d8cfa05e099.
-- bug-fix-typo remains as a separate branch at 668e41794f076977516a8655599dbf0182d1be61.
-- Pull request #1 is merged into main.
+All three required branch names now exist on GitHub.
+This is a GitHub API branch listing, not a verbatim local "git branch -vv" terminal transcript.
+To capture the required local terminal output after fetching the new branch, run:
+git fetch origin
+git branch -vv
