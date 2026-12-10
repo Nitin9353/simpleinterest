@@ -3,10 +3,10 @@ $ git branch -a
 * main
 
 $ git branch -vv
-  bug-fix-typo 668e417 README wording update (not merged)
-* main         a7ced6e Add simple-interest.sh
+  bug-fix-typo 668e417 README wording update
+* main         4fb9935 Merge pull request #1 from Nitin9353/bug-fix-typo
 
 Verified GitHub branch status:
-- main is the default branch.
-- bug-fix-typo exists as a separate branch.
-- No merge of bug-fix-typo into main is recorded yet.
+- main is the default branch and contains merge commit 4fb99353f3d63dcd0f594bac3dac8d8cfa05e099.
+- bug-fix-typo remains as a separate branch at 668e41794f076977516a8655599dbf0182d1be61.
+- Pull request #1 is merged into main.
