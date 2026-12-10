@@ -1,0 +1,18 @@
+First merge evidence (GitHub merge of bug-fix-typo into main)
+
+Requested branch commands:
+$ git checkout main
+Switched to branch 'main'
+
+$ git merge bug-fix-typo
+
+Verified merge result:
+Pull request #1: Fix README typo
+Base: main
+Head: bug-fix-typo
+State: merged
+Changed files: 1
+File changed: README.md
+Merge commit: 4fb99353f3d63dcd0f594bac3dac8d8cfa05e099
+
+The merge was completed through GitHub's pull-request merge action. The GitHub merge record confirms one file changed (README.md). This is not a verbatim local Git terminal transcript.
