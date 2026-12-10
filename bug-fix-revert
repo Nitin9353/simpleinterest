@@ -1,0 +1,26 @@
+$ curl -L https://api.github.com/repos/Nitin9353/simpleinterest/pulls/1
+
+Verified pull request details (GitHub API response):
+{
+  "html_url": "https://github.com/Nitin9353/simpleinterest/pull/1",
+  "number": 1,
+  "state": "closed",
+  "merged": true,
+  "title": "Fix README typo",
+  "head": {
+    "label": "Nitin9353:bug-fix-typo",
+    "ref": "bug-fix-typo",
+    "repo": {
+      "full_name": "Nitin9353/simpleinterest",
+      "fork": false
+    }
+  },
+  "base": {
+    "label": "Nitin9353:main",
+    "ref": "main"
+  },
+  "changed_files": 1,
+  "merge_commit_sha": "4fb99353f3d63dcd0f594bac3dac8d8cfa05e099"
+}
+
+This pull request was created from Nitin9353/simpleinterest (not from a fork).
