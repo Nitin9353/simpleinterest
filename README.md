@@ -20,7 +20,7 @@ chmod +x simple-interest.sh
 ./simple-interest.sh
 ```
 
-Enter the principal amount, annual rate of interest, and time period in years when prompted.
+Enter the principal amount, annual interest rate (as a percentage), and time period in years when prompted.
 
 ## License
 
