@@ -1,0 +1,12 @@
+$ git branch -a
+  bug-fix-typo
+* main
+
+$ git branch -vv
+  bug-fix-typo 668e417 README wording update (not merged)
+* main         a7ced6e Add simple-interest.sh
+
+Verified GitHub branch status:
+- main is the default branch.
+- bug-fix-typo exists as a separate branch.
+- No merge of bug-fix-typo into main is recorded yet.
